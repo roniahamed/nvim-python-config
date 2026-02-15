@@ -1,6 +1,6 @@
 -- ============================================
 -- Neovim Configuration for Python Development
--- GitHub: emran_ahamed
+-- GitHub: roniahamed
 -- ============================================
 
 -- Set leader key

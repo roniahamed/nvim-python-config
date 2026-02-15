@@ -17,7 +17,7 @@ Custom Neovim setup optimized for Python backend development.
 1. Make sure Neovim v0.10+ is installed
 2. Clone this repository:
    ```bash
-   git clone https://github.com/emran_ahamed/nvim-config.git ~/.config/nvim
+   git clone https://github.com/roniahamed/nvim-config.git ~/.config/nvim
    ```
 3. Launch Neovim - plugins will auto-install:
    ```bash
@@ -65,4 +65,4 @@ Add more plugins in `~/.config/nvim/lua/plugins/`.
 
 ## Author
 
-GitHub: [@emran_ahamed](https://github.com/emran_ahamed)
+GitHub: [@roniahamed](https://github.com/roniahamed)
